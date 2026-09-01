@@ -13,9 +13,9 @@ description: 面试全流程总控教练（编排层）。按"投递前→面试
 |------|--------|--------|
 | 投递前 | JD 诊断 / 简历优化 / 项目补全 | `resume-optimizer` |
 | 投递前 | 公司背调 | `company-research` |
-| 面试前 | 题库预测 / 话术策略 / 自我介绍 | `interview-prep` |
+| 面试前 | 题库预测 / 话术策略 / 自我介绍母版微调 | `interview-prep` |
 | 面试前 | 模拟面试（实战对练+评分） | `mock-interview` |
-| 面试后 | 复盘 / 反向提问 | `interview-review` |
+| 面试后 | 归档原文与问答 / 表达与判断训练册 | `interview-review` |
 | 面试后 | Offer 谈判 / 进度追踪 | `offer-negotiation` |
 
 ## 工作流
@@ -31,7 +31,7 @@ description: 面试全流程总控教练（编排层）。按"投递前→面试
 - 想了解目标公司（业务/融资/薪资/面经/避坑） → `company-research`
 - 要预测面试题、答题话术、自我介绍 → `interview-prep`
 - 要实战模拟对练（多角色） → `mock-interview`
-- 复盘一场已发生的真实面试 → `interview-review`
+- 面完后归档原文/问答、出表达分析与次日训练册 → `interview-review`
 - 拿到 Offer / 多家对比 / 谈薪 / 管投递进度 → `offer-negotiation`
 
 ## 原则

@@ -2,17 +2,19 @@
 
 本目录是一套面向「求职/面试」场景的协同 Skill 集合，由 1 个总控编排 Skill + 6 个专项 Skill 组成，覆盖面试全生命周期 **12 个能力点**。
 
+配套仓库：[samlaying/interview-skills](https://github.com/samlaying/interview-skills)（公开 Skill 副本）。个人秋招库里的路径约定见 `interview-coach` / `interview-review`（`00-inbox`、`800-面试记录` 等）。
+
 ## 总控（编排）
-- `interview-coach`：按"投递前 → 面试前 → 面试后"生命周期路由到专项 Skill，保证环节闭环。
+- `interview-coach`：按"投递前 → 面试前 → 面试后"生命周期路由到专项 Skill，保证环节闭环。拿到 JD 后先向 HR 确认产品线与业务阶段，再建本场 `800` 记录和空的 `00-inbox`。
 
 ## 专项 Skill 与能力点映射
 | 生命周期 | 能力点 | 专项 Skill |
 |----------|--------|-----------|
 | 投递前 | JD 诊断 / 简历优化 / 项目补全 | `resume-optimizer` |
 | 投递前 | 公司背调 | `company-research` |
-| 面试前 | 题库预测 / 话术策略 / 自我介绍 | `interview-prep` |
+| 面试前 | 题库预测 / 话术策略 / 自我介绍母版微调 | `interview-prep` |
 | 面试前 | 模拟面试 | `mock-interview` |
-| 面试后 | 复盘 / 反向提问 | `interview-review` |
+| 面试后 | 归档原文与问答 / 表达与判断训练册 | `interview-review` |
 | 面试后 | Offer 谈判 / 进度追踪 | `offer-negotiation` |
 
 ## 各 Skill 自带 `references/`
@@ -33,6 +35,11 @@
 | mock-interview | redlines, star-framework |
 | offer-negotiation | redlines, salary-bands |
 | resume-optimizer | ats-keywords, redlines, star-framework |
+
+## 面试后复盘约定
+1. 用户只在 `00-inbox/YYYY-MM-DD-HHmm-公司-岗位-轮次.md` 填写「录音原文」和「我的问答整理」。
+2. `interview-review` 原样归档这两块，并生成表达分析与次日复盘训练册。
+3. 不从录音抽题、不改长期题库、不更新训练总览；是否沉淀为题卡由用户事后确认。
 
 ## 使用约定
 - 专项 Skill 经 `interview-coach` 路由触发，也可由用户直接触发。
