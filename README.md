@@ -5,7 +5,7 @@
 配套仓库：[samlaying/interview-skills](https://github.com/samlaying/interview-skills)（公开 Skill 副本）。个人秋招库里的路径约定见 `interview-coach` / `interview-review`（`00-inbox`、`800-面试记录` 等）。
 
 ## 总控（编排）
-- `interview-coach`：按"投递前 → 面试前 → 面试后"生命周期路由到专项 Skill，保证环节闭环。拿到 JD 后先向 HR 确认产品线与业务阶段，再建本场 `800` 记录和空的 `00-inbox`。
+- `interview-coach`：按"投递前 → 面试前 → 面试后"生命周期路由到专项 Skill，保证环节闭环。拿到 JD 后先走「HR 沟通循环」（发 JD → 标 ❓ → 给话术 → 粘回复，确认产品线与业务阶段，目的为从 JD 定本场人设），再建本场 `800` 记录和空的 `00-inbox`。
 
 ## 专项 Skill 与能力点映射
 | 生命周期 | 能力点 | 专项 Skill |
